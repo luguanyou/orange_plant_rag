@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.venv
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_data/
+*.db
+.DS_Store
+.idea/
+.vscode/
+unpackage/
+uni_modules/
